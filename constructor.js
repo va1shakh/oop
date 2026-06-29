@@ -8,5 +8,5 @@ function Employee(){ //first letter of function name must be in upperCase
         return this.salary + this.bonus - this.tax;
     };
 }
-const result = new Employee();
+const result = new Employee(); //calling is different
 console.log('Your salary = ' + result.totalSalary());
